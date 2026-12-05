@@ -1,0 +1,13 @@
+// A sample deployment of the dev builds' update feed (index.ts). Copy it to wrangler.jsonc next to it, put in your own
+// Cloudflare account, domain and R2 bucket, then deploy with `bunx wrangler deploy` in this folder.
+// Accepted tokens: `bunx wrangler secret put DEV_TOKENS` (app/README.md, Dev builds).
+{
+  "name": "example-dev-updates",
+  "main": "index.ts",
+  "account_id": "<your-cloudflare-account-id>",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "dev-updates.example.com", "custom_domain": true }],
+  "r2_buckets": [{ "binding": "DEV", "bucket_name": "<your-r2-bucket>" }],
+  "vars": { "PUBLIC_FEED": "https://updates.example.com/appcast.xml" }
+}

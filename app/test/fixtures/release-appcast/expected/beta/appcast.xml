@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Kansei Updates</title>
+    <link>https://updates.usekansei.com/</link>
+    <description>Latest releases of Kansei for Mac</description>
+    <language>en</language>
+    <item>
+      <title>Kansei 9.2.0-beta.1</title>
+      <pubDate>DATE</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>91</sparkle:version>
+      <sparkle:shortVersionString>9.2.0-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://updates.usekansei.com/notes/9.2.0-beta.1.html</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul>
+<li><strong>A picture:</strong> <img src="https://example.com/a.png" alt="the agent list" title="Agents"></li>
+<li>Press <kbd>⌘U</kbd> for usage, with <code>]]&gt;</code> and a <a href="https://example.com/notes?a=1&b=2">link</a>.</li>
+<li><img src="https://example.com/b.png" onerror="alert(1)"> and <span style="color: red">red</span><br>text</li>
+</ul>
+<details>
+<summary>More</summary>
+<p>Hidden</p>
+</details>
+
+<!-- a comment with ]]]]><![CDATA[> in it -->]]></description>
+      <enclosure url="https://updates.usekansei.com/Kansei-9.2.0-beta.1.zip" length="3" type="application/octet-stream" sparkle:edSignature="sig" />
+    </item>
+    <item>
+      <title>Kansei 9.1.0</title>
+      <pubDate>DATE</pubDate>
+      <sparkle:version>90</sparkle:version>
+      <sparkle:shortVersionString>9.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://updates.usekansei.com/notes/9.1.0.html</sparkle:releaseNotesLink>
+      <description><![CDATA[<ul>
+<li><img src="https://example.com/c.png" alt="Stable picture"></li>
+<li>Inline <b>HTML</b> with <kbd>Esc</kbd>.</li>
+</ul>
+<script src="https://example.com/d.js"></script>]]></description>
+      <enclosure url="https://updates.usekansei.com/Kansei-9.1.0.zip" length="3" type="application/octet-stream" sparkle:edSignature="sig" />
+    </item>
+  </channel>
+</rss>

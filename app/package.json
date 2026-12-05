@@ -1,0 +1,27 @@
+{
+  "name": "kansei-app",
+  "private": true,
+  "version": "0.5.3",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/server/index.ts",
+    "start": "NODE_ENV=production bun src/server/index.ts",
+    "build:server": "scripts/build-server.sh dist/kansei-server",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dompurify": "^3.2.4",
+    "jose": "6.2.17",
+    "lucide-react": "^0.468.0",
+    "marked": "^15.0.7",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.2.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.2"
+  }
+}

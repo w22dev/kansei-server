@@ -1,0 +1,11 @@
+{
+  "name": "kansei",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE.md",
+  "scripts": {
+    "app": "bun run --cwd app start -- --open",
+    "dev": "bun run --cwd app dev",
+    "test": "bun run --cwd app test",
+    "typecheck": "bun run --cwd app typecheck"
+  }
+}

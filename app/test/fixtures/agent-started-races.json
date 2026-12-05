@@ -1,0 +1,1399 @@
+[
+ {
+  "name": "queued-while-streaming",
+  "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+  "events": [
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "59714c25-8f63-4b01-8bf0-487ad3968a40",
+     "seq": 7,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "First. REPLAY:agent-started-tool:1500",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.757Z"
+    },
+    "id": 63
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "1209924e-2336-4b8a-8f02-1119c1bfeba2",
+     "seq": 8,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.757Z"
+    },
+    "id": 65
+   },
+   {
+    "type": "message.activity",
+    "data": {
+     "id": "1209924e-2336-4b8a-8f02-1119c1bfeba2",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "activity": {
+      "label": "Ran",
+      "detail": "ls"
+     }
+    },
+    "id": 68
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "1209924e-2336-4b8a-8f02-1119c1bfeba2",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 69
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "1209924e-2336-4b8a-8f02-1119c1bfeba2",
+     "seq": 8,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits",
+     "attachments": [],
+     "quote": null,
+     "activity": [
+      {
+       "label": "Ran",
+       "detail": "ls"
+      }
+     ],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.757Z"
+    },
+    "id": 71
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "seq": 9,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.897Z"
+    },
+    "id": 76
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "Background job finished. Let me check. "
+    },
+    "id": 79
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "0c167b41-a57a-48bb-8bd4-603c96628801",
+     "seq": 10,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Are you done? SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "queued",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.914Z"
+    },
+    "id": 80
+   },
+   {
+    "type": "message.activity",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "activity": {
+      "label": "Ran",
+      "detail": "echo checked"
+     }
+    },
+    "id": 82
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "\n\n\n\nFollow-up: t"
+    },
+    "id": 83
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "he backgroun"
+    },
+    "id": 84
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "d job printe"
+    },
+    "id": 85
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "d done. Chec"
+    },
+    "id": 86
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "ked it with "
+    },
+    "id": 87
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "a tool."
+    },
+    "id": 88
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+     "seq": 9,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "Background job finished. Let me check. \n\n\n\nFollow-up: the background job printed done. Checked it with a tool.",
+     "attachments": [],
+     "quote": null,
+     "activity": [
+      {
+       "label": "Ran",
+       "detail": "echo checked"
+      }
+     ],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.897Z"
+    },
+    "id": 90
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "0c167b41-a57a-48bb-8bd4-603c96628801",
+     "seq": 10,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Are you done? SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:19.914Z"
+    },
+    "id": 93
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "8a9040e0-8d8d-4471-8284-83d18941302d",
+     "seq": 11,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:21.800Z"
+    },
+    "id": 94
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "8a9040e0-8d8d-4471-8284-83d18941302d",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 97
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "8a9040e0-8d8d-4471-8284-83d18941302d",
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "delta": " fresh=false"
+    },
+    "id": 98
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "8a9040e0-8d8d-4471-8284-83d18941302d",
+     "seq": 11,
+     "agentId": "1f3a07a2-b5f2-4343-87d9-a2021561f320",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits fresh=false",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:21.800Z"
+    },
+    "id": 100
+   }
+  ],
+  "saved": [
+   {
+    "id": "59714c25-8f63-4b01-8bf0-487ad3968a40",
+    "role": "user",
+    "status": "done",
+    "text": "First. REPLAY:agent-started-tool:1500",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "1209924e-2336-4b8a-8f02-1119c1bfeba2",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits",
+    "activity": 1,
+    "prompts": []
+   },
+   {
+    "id": "eca4e5f4-d641-4dfb-99ac-4356ff6a6043",
+    "role": "agent",
+    "status": "done",
+    "text": "Background job finished. Let me check. \n\n\n\nFollow-up: the background job printed done. Checked it with a tool.",
+    "activity": 1,
+    "prompts": []
+   },
+   {
+    "id": "0c167b41-a57a-48bb-8bd4-603c96628801",
+    "role": "user",
+    "status": "done",
+    "text": "Are you done? SHOW-HISTORY",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "8a9040e0-8d8d-4471-8284-83d18941302d",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits fresh=false",
+    "activity": 0,
+    "prompts": []
+   }
+  ]
+ },
+ {
+  "name": "held-save",
+  "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+  "events": [
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "409cd6c4-1f2f-47f6-9c72-bb74b459beb2",
+     "seq": 20,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "First. REPLAY:agent-started-reply",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.008Z"
+    },
+    "id": 165
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "fae4dbaf-00cc-4bdd-a42d-d8b5a6191c9b",
+     "seq": 21,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.008Z"
+    },
+    "id": 167
+   },
+   {
+    "type": "message.activity",
+    "data": {
+     "id": "fae4dbaf-00cc-4bdd-a42d-d8b5a6191c9b",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "activity": {
+      "label": "Ran",
+      "detail": "ls"
+     }
+    },
+    "id": 170
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "fae4dbaf-00cc-4bdd-a42d-d8b5a6191c9b",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 171
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "51ee6ba7-a30d-45a9-bac2-e1129607f579",
+     "seq": 22,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Second. SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "queued",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.062Z"
+    },
+    "id": 172
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "fae4dbaf-00cc-4bdd-a42d-d8b5a6191c9b",
+     "seq": 21,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits",
+     "attachments": [],
+     "quote": null,
+     "activity": [
+      {
+       "label": "Ran",
+       "detail": "ls"
+      }
+     ],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.008Z"
+    },
+    "id": 176
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "51ee6ba7-a30d-45a9-bac2-e1129607f579",
+     "seq": 24,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Second. SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "queued",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.062Z"
+    },
+    "id": 179
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "seq": 23,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.800Z"
+    },
+    "id": 180
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "Follow-up: t"
+    },
+    "id": 183
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "he backgroun"
+    },
+    "id": 184
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "d job finish"
+    },
+    "id": 185
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "ed and print"
+    },
+    "id": 186
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "ed done."
+    },
+    "id": 187
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+     "seq": 23,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "Follow-up: the background job finished and printed done.",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.800Z"
+    },
+    "id": 189
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "51ee6ba7-a30d-45a9-bac2-e1129607f579",
+     "seq": 24,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Second. SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:25.062Z"
+    },
+    "id": 192
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "f1b670e4-2f8d-402e-b14e-9348de572a74",
+     "seq": 25,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.141Z"
+    },
+    "id": 193
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "f1b670e4-2f8d-402e-b14e-9348de572a74",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 196
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "f1b670e4-2f8d-402e-b14e-9348de572a74",
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "delta": " fresh=false"
+    },
+    "id": 197
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "f1b670e4-2f8d-402e-b14e-9348de572a74",
+     "seq": 25,
+     "agentId": "d83c9be3-4361-478b-ac51-2686ffbc2c16",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits fresh=false",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.141Z"
+    },
+    "id": 199
+   }
+  ],
+  "saved": [
+   {
+    "id": "409cd6c4-1f2f-47f6-9c72-bb74b459beb2",
+    "role": "user",
+    "status": "done",
+    "text": "First. REPLAY:agent-started-reply",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "fae4dbaf-00cc-4bdd-a42d-d8b5a6191c9b",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits",
+    "activity": 1,
+    "prompts": []
+   },
+   {
+    "id": "c4822d59-87b7-4b14-918d-b67e137ba695",
+    "role": "agent",
+    "status": "done",
+    "text": "Follow-up: the background job finished and printed done.",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "51ee6ba7-a30d-45a9-bac2-e1129607f579",
+    "role": "user",
+    "status": "done",
+    "text": "Second. SHOW-HISTORY",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "f1b670e4-2f8d-402e-b14e-9348de572a74",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits fresh=false",
+    "activity": 0,
+    "prompts": []
+   }
+  ]
+ },
+ {
+  "name": "prompt-gap",
+  "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+  "events": [
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "8651826c-5995-4ff2-9944-465e173e6e93",
+     "seq": 26,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "First. REPLAY:agent-started-reply:0:1500",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.224Z"
+    },
+    "id": 205
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "28eeb44b-4d13-4e5c-b5bc-08268a9d1949",
+     "seq": 27,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.224Z"
+    },
+    "id": 207
+   },
+   {
+    "type": "message.activity",
+    "data": {
+     "id": "28eeb44b-4d13-4e5c-b5bc-08268a9d1949",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "activity": {
+      "label": "Ran",
+      "detail": "ls"
+     }
+    },
+    "id": 210
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "28eeb44b-4d13-4e5c-b5bc-08268a9d1949",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 211
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "28eeb44b-4d13-4e5c-b5bc-08268a9d1949",
+     "seq": 27,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits",
+     "attachments": [],
+     "quote": null,
+     "activity": [
+      {
+       "label": "Ran",
+       "detail": "ls"
+      }
+     ],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.224Z"
+    },
+    "id": 213
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "f79754c7-ffea-4a7f-9eec-d1efa2c1c048",
+     "seq": 28,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Second. SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.277Z"
+    },
+    "id": 217
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "702357be-e5a7-456b-a3b1-08b9f149b6bd",
+     "seq": 29,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.277Z"
+    },
+    "id": 219
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "seq": 30,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.279Z"
+    },
+    "id": 223
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "Follow-up: t"
+    },
+    "id": 225
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "he backgroun"
+    },
+    "id": 226
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "d job finish"
+    },
+    "id": 227
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "ed and print"
+    },
+    "id": 228
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "ed done."
+    },
+    "id": 229
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "703c257d-02c8-4748-a8b2-146685126f18",
+     "seq": 30,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "Follow-up: the background job finished and printed done.",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.279Z"
+    },
+    "id": 230
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "f79754c7-ffea-4a7f-9eec-d1efa2c1c048",
+     "seq": 31,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Second. SHOW-HISTORY",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.277Z"
+    },
+    "id": 234
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "702357be-e5a7-456b-a3b1-08b9f149b6bd",
+     "seq": 32,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.277Z"
+    },
+    "id": 236
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "702357be-e5a7-456b-a3b1-08b9f149b6bd",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 238
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "702357be-e5a7-456b-a3b1-08b9f149b6bd",
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "delta": " fresh=false"
+    },
+    "id": 239
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "702357be-e5a7-456b-a3b1-08b9f149b6bd",
+     "seq": 32,
+     "agentId": "952641e5-edf8-4bdb-bc1f-3f96d1d9da80",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits fresh=false",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:26.277Z"
+    },
+    "id": 241
+   }
+  ],
+  "saved": [
+   {
+    "id": "8651826c-5995-4ff2-9944-465e173e6e93",
+    "role": "user",
+    "status": "done",
+    "text": "First. REPLAY:agent-started-reply:0:1500",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "28eeb44b-4d13-4e5c-b5bc-08268a9d1949",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits",
+    "activity": 1,
+    "prompts": []
+   },
+   {
+    "id": "703c257d-02c8-4748-a8b2-146685126f18",
+    "role": "agent",
+    "status": "done",
+    "text": "Follow-up: the background job finished and printed done.",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "f79754c7-ffea-4a7f-9eec-d1efa2c1c048",
+    "role": "user",
+    "status": "done",
+    "text": "Second. SHOW-HISTORY",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "702357be-e5a7-456b-a3b1-08b9f149b6bd",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits fresh=false",
+    "activity": 0,
+    "prompts": []
+   }
+  ]
+ },
+ {
+  "name": "dismissed-question",
+  "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+  "events": [
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "2842a28d-d71b-49e3-8869-c8f82bbf24fe",
+     "seq": 33,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "LATER-ASK-SILENT",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.725Z"
+    },
+    "id": 247
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "c7b31b98-1311-45a7-baaa-223d016fbf8b",
+     "seq": 34,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.725Z"
+    },
+    "id": 249
+   },
+   {
+    "type": "message.activity",
+    "data": {
+     "id": "c7b31b98-1311-45a7-baaa-223d016fbf8b",
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "activity": {
+      "label": "Ran",
+      "detail": "ls"
+     }
+    },
+    "id": 252
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c7b31b98-1311-45a7-baaa-223d016fbf8b",
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 253
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "c7b31b98-1311-45a7-baaa-223d016fbf8b",
+     "seq": 34,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits",
+     "attachments": [],
+     "quote": null,
+     "activity": [
+      {
+       "label": "Ran",
+       "detail": "ls"
+      }
+     ],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.725Z"
+    },
+    "id": 255
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "e11dacbc-6894-4c40-ae66-187143eb23a7",
+     "seq": 35,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.892Z"
+    },
+    "id": 260
+   },
+   {
+    "type": "message.part",
+    "data": {
+     "id": "e11dacbc-6894-4c40-ae66-187143eb23a7",
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "part": {
+      "kind": "approval",
+      "source": "runtime",
+      "title": "Silent: Restart the deploy.",
+      "detail": "It failed while you were away.",
+      "code": "deploy --again",
+      "questions": [
+       {
+        "id": "decision",
+        "question": "Allow this?",
+        "options": [
+         {
+          "id": "allow_once",
+          "label": "Allow once",
+          "tone": "primary"
+         },
+         {
+          "id": "deny",
+          "label": "Deny",
+          "tone": "danger"
+         }
+        ]
+       }
+      ],
+      "type": "prompt",
+      "id": "cf3e2dc7-a243-4d3b-b9b4-c7f74bf90a17",
+      "state": "open",
+      "at": 0
+     }
+    },
+    "id": 263
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "f5add4aa-ab6b-4f84-8f64-fd654c02e4b3",
+     "seq": 36,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Normal after the dismissed prompt",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "queued",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:31.211Z"
+    },
+    "id": 266
+   },
+   {
+    "type": "message.part",
+    "data": {
+     "id": "e11dacbc-6894-4c40-ae66-187143eb23a7",
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "part": {
+      "kind": "approval",
+      "source": "runtime",
+      "title": "Silent: Restart the deploy.",
+      "detail": "It failed while you were away.",
+      "code": "deploy --again",
+      "questions": [
+       {
+        "id": "decision",
+        "question": "Allow this?",
+        "options": [
+         {
+          "id": "allow_once",
+          "label": "Allow once",
+          "tone": "primary"
+         },
+         {
+          "id": "deny",
+          "label": "Deny",
+          "tone": "danger"
+         }
+        ]
+       }
+      ],
+      "type": "prompt",
+      "id": "cf3e2dc7-a243-4d3b-b9b4-c7f74bf90a17",
+      "state": "dismissed",
+      "at": 0,
+      "answeredAt": "2026-12-05T04:39:31.212Z"
+     }
+    },
+    "id": 268
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "e11dacbc-6894-4c40-ae66-187143eb23a7",
+     "seq": 35,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [
+      {
+       "kind": "approval",
+       "source": "runtime",
+       "title": "Silent: Restart the deploy.",
+       "detail": "It failed while you were away.",
+       "code": "deploy --again",
+       "questions": [
+        {
+         "id": "decision",
+         "question": "Allow this?",
+         "options": [
+          {
+           "id": "allow_once",
+           "label": "Allow once",
+           "tone": "primary"
+          },
+          {
+           "id": "deny",
+           "label": "Deny",
+           "tone": "danger"
+          }
+         ]
+        }
+       ],
+       "type": "prompt",
+       "id": "cf3e2dc7-a243-4d3b-b9b4-c7f74bf90a17",
+       "state": "dismissed",
+       "at": 0,
+       "answeredAt": "2026-12-05T04:39:31.212Z"
+      }
+     ],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:28.892Z"
+    },
+    "id": 271
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "f5add4aa-ab6b-4f84-8f64-fd654c02e4b3",
+     "seq": 36,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "user",
+     "fromAgentId": null,
+     "text": "Normal after the dismissed prompt",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:31.211Z"
+    },
+    "id": 274
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "c0bb812f-fb73-4e57-8378-0dc836f300b1",
+     "seq": 37,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "streaming",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:33.240Z"
+    },
+    "id": 275
+   },
+   {
+    "type": "message.delta",
+    "data": {
+     "id": "c0bb812f-fb73-4e57-8378-0dc836f300b1",
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "delta": "model=default effort=default mode=accept_edits"
+    },
+    "id": 278
+   },
+   {
+    "type": "message.upsert",
+    "data": {
+     "id": "c0bb812f-fb73-4e57-8378-0dc836f300b1",
+     "seq": 37,
+     "agentId": "6c23cf8e-8a0a-4f15-acf5-09b43db818c2",
+     "role": "agent",
+     "fromAgentId": null,
+     "text": "model=default effort=default mode=accept_edits",
+     "attachments": [],
+     "quote": null,
+     "activity": [],
+     "parts": [],
+     "status": "done",
+     "error": null,
+     "commit": null,
+     "createdAt": "2026-12-05T04:39:33.240Z"
+    },
+    "id": 280
+   }
+  ],
+  "saved": [
+   {
+    "id": "2842a28d-d71b-49e3-8869-c8f82bbf24fe",
+    "role": "user",
+    "status": "done",
+    "text": "LATER-ASK-SILENT",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "c7b31b98-1311-45a7-baaa-223d016fbf8b",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits",
+    "activity": 1,
+    "prompts": []
+   },
+   {
+    "id": "e11dacbc-6894-4c40-ae66-187143eb23a7",
+    "role": "agent",
+    "status": "done",
+    "text": "",
+    "activity": 0,
+    "prompts": [
+     "dismissed"
+    ]
+   },
+   {
+    "id": "f5add4aa-ab6b-4f84-8f64-fd654c02e4b3",
+    "role": "user",
+    "status": "done",
+    "text": "Normal after the dismissed prompt",
+    "activity": 0,
+    "prompts": []
+   },
+   {
+    "id": "c0bb812f-fb73-4e57-8378-0dc836f300b1",
+    "role": "agent",
+    "status": "done",
+    "text": "model=default effort=default mode=accept_edits",
+    "activity": 0,
+    "prompts": []
+   }
+  ]
+ }
+]

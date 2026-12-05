@@ -1,0 +1,16 @@
+node_modules/
+dist/
+apple/build/
+.env
+.env.local
+*.log
+.DS_Store
+.wrangler/
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.p8
+*.p12
+*.mobileprovision
+*.cer

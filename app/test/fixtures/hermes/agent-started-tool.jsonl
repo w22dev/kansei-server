@@ -1,0 +1,12 @@
+{"after":1000,"update":{"content":{"text":"Background job finished. Let me check. ","type":"text"},"messageId":"sample-tool-message-1","sessionUpdate":"agent_message_chunk"}}
+{"after":1005,"update":{"content":[{"content":{"text":"$ echo checked","type":"text"},"type":"content"}],"kind":"execute","locations":[],"title":"terminal: echo checked","toolCallId":"sample-call-1","sessionUpdate":"tool_call"}}
+{"after":1042,"update":{"content":[{"content":{"text":"terminal result\n- **output:** checked\n- **exit_code:** 0","type":"text"},"type":"content"}],"kind":"execute","status":"completed","toolCallId":"sample-call-1","sessionUpdate":"tool_call_update"}}
+{"after":1046,"update":{"size":128000,"used":63,"sessionUpdate":"usage_update"}}
+{"after":1052,"update":{"content":{"text":"\n\nFollow-up: t","type":"text"},"messageId":"sample-tool-message-2","sessionUpdate":"agent_message_chunk"}}
+{"after":1052,"update":{"content":{"text":"he backgroun","type":"text"},"messageId":"sample-tool-message-2","sessionUpdate":"agent_message_chunk"}}
+{"after":1052,"update":{"content":{"text":"d job printe","type":"text"},"messageId":"sample-tool-message-2","sessionUpdate":"agent_message_chunk"}}
+{"after":1052,"update":{"content":{"text":"d done. Chec","type":"text"},"messageId":"sample-tool-message-2","sessionUpdate":"agent_message_chunk"}}
+{"after":1052,"update":{"content":{"text":"ked it with ","type":"text"},"messageId":"sample-tool-message-2","sessionUpdate":"agent_message_chunk"}}
+{"after":1052,"update":{"content":{"text":"a tool.","type":"text"},"messageId":"sample-tool-message-2","sessionUpdate":"agent_message_chunk"}}
+{"after":1057,"update":{"size":128000,"used":106,"sessionUpdate":"usage_update"}}
+{"after":1154,"update":{"configOptions":[],"sessionUpdate":"config_option_update"}}

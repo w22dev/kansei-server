@@ -1,0 +1,7 @@
+{"after":1000,"update":{"content":{"text":"Follow-up: t","type":"text"},"messageId":"sample-reply-message-1","sessionUpdate":"agent_message_chunk"}}
+{"after":1000,"update":{"content":{"text":"he backgroun","type":"text"},"messageId":"sample-reply-message-1","sessionUpdate":"agent_message_chunk"}}
+{"after":1000,"update":{"content":{"text":"d job finish","type":"text"},"messageId":"sample-reply-message-1","sessionUpdate":"agent_message_chunk"}}
+{"after":1000,"update":{"content":{"text":"ed and print","type":"text"},"messageId":"sample-reply-message-1","sessionUpdate":"agent_message_chunk"}}
+{"after":1000,"update":{"content":{"text":"ed done.","type":"text"},"messageId":"sample-reply-message-1","sessionUpdate":"agent_message_chunk"}}
+{"after":1021,"update":{"size":128000,"used":15,"sessionUpdate":"usage_update"}}
+{"after":1116,"update":{"configOptions":[],"sessionUpdate":"config_option_update"}}
